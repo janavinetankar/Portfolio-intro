@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 span {
+  color: #000204;
+}
+
+ul {
+  margin-top: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.tools span {
+  display: inline-block;
+  background: #e3f0ff;
+  color: #1d58a5;
+  padding: 6px 12px;
+  margin: 6px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+
+
+ .skills {
+  margin-top: 15px;
+}
+
